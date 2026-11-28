@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HomeLedger — a household budget site: monthly overview, category budgets, transactions, bills and savings goals for one family.">
+  <title>HomeLedger — Household Budget</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">$</span>
+      <span class="brand-name">HomeLedger</span>
+      <span class="brand-sub">household budget</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-link" data-page="dashboard" href="#/">Dashboard</a>
+      <a class="nav-link" data-page="transactions" href="#/transactions">Transactions</a>
+      <a class="nav-link" data-page="budgets" href="#/budgets">Budgets</a>
+      <a class="nav-link" data-page="bills" href="#/bills">Bills</a>
+      <a class="nav-link" data-page="goals" href="#/goals">Goals</a>
+      <a class="nav-link" data-page="reports" href="#/reports">Reports</a>
+    </nav>
+  </header>
+
+  <main id="app" class="wrap" aria-live="off"></main>
+
+  <footer class="footer wrap">
+    <p><strong>HomeLedger</strong> — a demo household budget for the Rivera family, November 2026.
+      All data is stored only in your browser (localStorage); nothing leaves your device.</p>
+    <p><button class="btn small" id="reset-data" type="button">Reset sample data</button>
+      <span class="footer-note">Made for make.fun's “Make the best household budget site” bounty.</span></p>
+  </footer>
+
+  <p id="live" class="visually-hidden" aria-live="polite"></p>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
